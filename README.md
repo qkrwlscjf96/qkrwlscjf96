@@ -53,16 +53,7 @@ Building data-driven solutions for manufacturing process optimization and yield 
 [![Presentation](https://img.shields.io/badge/Presentation-334155?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/qkrwlscjf96/paper/blob/main/docs/%EC%A0%9C%EC%A1%B0%20%EA%B3%B5%EC%A0%95%20%EC%9D%B4%EC%83%81%ED%83%90%EC%A7%80%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%8A%B9%EC%84%B1%20%EC%A7%80%ED%91%9C%20%EA%B8%B0%EB%B0%98%20%EA%B0%80%EC%A4%91%20%ED%95%99%EC%8A%B5_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
 ![Thesis](https://img.shields.io/badge/Thesis-Pending-94A3B8?style=flat-square)
 
-## Selected Projects
-
-| Project | Description | Repository |
-| :--- | :--- | :--- |
-| Stock Anomaly Detection | 주가 데이터 기반 이상탐지 | [GitHub](https://github.com/qkrwlscjf96/stock) |
-| Sales Dashboard | 매출 데이터 분석 및 시각화 | [GitHub](https://github.com/qkrwlscjf96/sales_dashboard) |
-| News Analytics | 뉴스 데이터 수집 및 요약 | [GitHub](https://github.com/qkrwlscjf96/news_crawling) |
-| Lotto Analysis | 로또 데이터 탐색 및 예측 실험 | [GitHub](https://github.com/qkrwlscjf96/lotto) |
-
-## Research & Presentations
+## Academic Projects
 
 | Topic | Material |
 | :--- | :--- |
@@ -70,6 +61,15 @@ Building data-driven solutions for manufacturing process optimization and yield 
 | 일산지역 독서실 매출 영향도 분석 | [PDF](https://github.com/qkrwlscjf96/daniel.park/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EC%9D%BC%EC%82%B0%EC%A7%80%EC%97%AD%20%EB%8F%85%EC%84%9C%EC%8B%A4%20%EB%A7%A4%EC%B6%9C%20%EC%98%81%ED%96%A5%EB%8F%84%20%EB%B6%84%EC%84%9D.pdf) |
 | 영화 리뷰 감성 분석 | [PDF](https://github.com/qkrwlscjf96/daniel.park/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EB%A6%AC%EB%B7%B0%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%8D%EC%A0%95%EB%B6%80%EC%A0%95%20%EC%98%88%EC%B8%A1.pdf) |
 | 돈사 최적 환경 예측 | [PDF](https://github.com/qkrwlscjf96/daniel.park/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/AI%20%EB%8F%88%EC%82%AC%20%EC%98%88%EC%B8%A1.pdf) |
+
+## Personal Projects
+
+| Project | Description | Repository |
+| :--- | :--- | :--- |
+| Stock Anomaly Detection | 주가 데이터 기반 이상탐지 | [GitHub](https://github.com/qkrwlscjf96/stock) |
+| Sales Dashboard | 매출 데이터 분석 및 시각화 | [GitHub](https://github.com/qkrwlscjf96/sales_dashboard) |
+| News Analytics | 뉴스 데이터 수집 및 요약 | [GitHub](https://github.com/qkrwlscjf96/news_crawling) |
+| Lotto Analysis | 로또 데이터 탐색 및 예측 실험 | [GitHub](https://github.com/qkrwlscjf96/lotto) |
 
 ## Languages
 
