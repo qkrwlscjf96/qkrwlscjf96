@@ -1,4 +1,3 @@
-
 # Jincheol Park | Daniel Park
 
 **Data Scientist · Industrial AI · Machine Learning**
@@ -12,6 +11,8 @@ Building data-driven solutions for manufacturing process optimization and yield 
 
 - **LG Display** — AI & Yield Improvement | 2025.02 – Present
 - **LG Display** — Customer Support Engineering | 2022.07 – 2025.02
+- **Texas Instruments** — Technical Sales Engineer | 2022.01 – 2022.06
+- **Texas Instruments** — Technical Sales Engineer Intern | 2021.07 – 2021.08
 - **Sogang University** — M.S. in Data Science & Artificial Intelligence, Graduate School of AI & Software
 - **Pusan National University** — B.S. in Electrical Engineering
 
@@ -69,4 +70,9 @@ Focused on Manufacturing AI, Anomaly Detection, Machine Learning, and Data-drive
 | 영화 리뷰 감성 분석 | [PDF](https://github.com/qkrwlscjf96/daniel.park/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/%EB%A6%AC%EB%B7%B0%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EA%B8%8D%EC%A0%95%EB%B6%80%EC%A0%95%20%EC%98%88%EC%B8%A1.pdf) |
 | 돈사 최적 환경 예측 | [PDF](https://github.com/qkrwlscjf96/daniel.park/blob/main/%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C/AI%20%EB%8F%88%EC%82%AC%20%EC%98%88%EC%B8%A1.pdf) |
 
+## Languages
+
+- Korean — Native
+- English — Conversational Proficiency
+- Chinese (Mandarin) — Basic Proficiency (Previously achieved HSK Level 6)
 
