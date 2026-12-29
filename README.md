@@ -49,6 +49,10 @@ Building data-driven solutions for manufacturing process optimization and yield 
 - Manufacturing defect prediction
 - Machine learning model evaluation using nested cross-validation
 
+[![Source Code](https://img.shields.io/badge/Source_Code-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/qkrwlscjf96/paper)
+[![Presentation](https://img.shields.io/badge/Presentation-334155?style=flat-square&logo=readthedocs&logoColor=white)](https://github.com/qkrwlscjf96/paper/blob/main/docs/%EC%A0%9C%EC%A1%B0%20%EA%B3%B5%EC%A0%95%20%EC%9D%B4%EC%83%81%ED%83%90%EC%A7%80%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%ED%8A%B9%EC%84%B1%20%EC%A7%80%ED%91%9C%20%EA%B8%B0%EB%B0%98%20%EA%B0%80%EC%A4%91%20%ED%95%99%EC%8A%B5_%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C.pdf)
+![Thesis](https://img.shields.io/badge/Thesis-Pending-94A3B8?style=flat-square)
+
 ## Selected Projects
 
 | Project | Description | Repository |
