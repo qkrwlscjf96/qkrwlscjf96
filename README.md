@@ -10,7 +10,7 @@ Building data-driven solutions for manufacturing process optimization and yield 
 ## About Me
 
 - **LG Display** — AI & Yield Improvement | 2025.02 – Present
-- **LG Display** — Customer Support Engineering | 2022.07 – 2025.02
+- **LG Display** — Customer Support Engineer | 2022.07 – 2025.02
 - **Texas Instruments** — Technical Sales Engineer | 2022.01 – 2022.06
 - **Texas Instruments** — Technical Sales Engineer Intern | 2021.07 – 2021.08
 - **Sogang University** — M.S. in Data Science & Artificial Intelligence, Graduate School of AI & Software
