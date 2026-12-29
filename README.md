@@ -15,9 +15,7 @@ Building data-driven solutions for manufacturing process optimization and yield 
 - **Texas Instruments** — Technical Sales Engineer Intern | 2021.07 – 2021.08
 - **Sogang University** — M.S. in Data Science & Artificial Intelligence, Graduate School of AI & Software
 - **Pusan National University** — B.S. in Electrical Engineering
-
-Focused on Manufacturing AI, Anomaly Detection, Machine Learning, and Data-driven Process Optimization.
-
+  
 ## Tech Stack
 
 **Languages**
