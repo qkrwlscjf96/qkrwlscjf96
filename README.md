@@ -2,7 +2,7 @@
 
 **Data Scientist · Industrial AI · Machine Learning**
 
-Building data-driven solutions for manufacturing process optimization and yield improvement.
+Building data-driven solutions that turn insights into actionable intelligence.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielparkkr/)
 [![YouTube](https://img.shields.io/badge/YouTube-282828?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC9TrhcSB5vCn6Vl4Um2eFMg)
